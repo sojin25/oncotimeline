@@ -1,0 +1,168 @@
+[
+  {
+    "path": "/api/search",
+    "body": {
+      "message": "Patients with lung cancer who had a PET/CT"
+    }
+  },
+  {
+    "path": "/api/chat",
+    "body": {
+      "screen": "patient",
+      "patientId": "siimandy",
+      "kind": "summary",
+      "message": "",
+      "history": [],
+      "view": {
+        "selectedItemId": "ImagingStudy/a956893214499959",
+        "selectedItemIds": [
+          "ImagingStudy/a956893214499959"
+        ],
+        "panes": {
+          "imageItemIds": [
+            "ImagingStudy/a956893214499959"
+          ],
+          "textItemId": "DiagnosticReport/a956893214499959"
+        },
+        "lanes": [
+          "imaging",
+          "report",
+          "pathology",
+          "diagnosis",
+          "encounter",
+          "lab",
+          "medication"
+        ],
+        "timeRange": {
+          "from": "2000-01-14",
+          "to": "2000-05-08"
+        }
+      }
+    }
+  },
+  {
+    "path": "/api/chat",
+    "body": {
+      "screen": "patient",
+      "patientId": "siimandy",
+      "kind": "summarize",
+      "message": "Summarize",
+      "history": [
+        {
+          "role": "assistant",
+          "text": "Capture run: this is a fake answer. No AI call was made."
+        }
+      ],
+      "view": {
+        "selectedItemId": "DiagnosticReport/a956893214499959",
+        "selectedItemIds": [
+          "ImagingStudy/a508258761846499",
+          "ImagingStudy/a372611551565644",
+          "ImagingStudy/a411079800582267",
+          "ImagingStudy/a5748109426316800",
+          "ImagingStudy/a5748109426316801",
+          "ImagingStudy/a5748109426316802",
+          "ImagingStudy/a5748109426316804",
+          "ImagingStudy/a956893214499959",
+          "DiagnosticReport/a508258761846499",
+          "DiagnosticReport/a372611551565644",
+          "DiagnosticReport/a411079800582267",
+          "DiagnosticReport/a956893214499959"
+        ],
+        "panes": {
+          "imageItemIds": [
+            "ImagingStudy/a508258761846499"
+          ],
+          "textItemId": "DiagnosticReport/a508258761846499"
+        },
+        "lanes": [
+          "imaging",
+          "report",
+          "pathology",
+          "diagnosis",
+          "encounter",
+          "lab",
+          "medication"
+        ],
+        "timeRange": {
+          "from": "2000-01-14",
+          "to": "2000-05-08"
+        }
+      },
+      "summarizeItemIds": [
+        "ImagingStudy/a508258761846499",
+        "ImagingStudy/a372611551565644",
+        "ImagingStudy/a411079800582267",
+        "ImagingStudy/a5748109426316800",
+        "ImagingStudy/a5748109426316801",
+        "ImagingStudy/a5748109426316802",
+        "ImagingStudy/a5748109426316804",
+        "ImagingStudy/a956893214499959",
+        "DiagnosticReport/a508258761846499",
+        "DiagnosticReport/a372611551565644",
+        "DiagnosticReport/a411079800582267",
+        "DiagnosticReport/a956893214499959"
+      ],
+      "anchorItemId": "ImagingStudy/a956893214499959"
+    }
+  },
+  {
+    "path": "/api/chat",
+    "body": {
+      "screen": "patient",
+      "patientId": "siimandy",
+      "kind": "message",
+      "message": "How has the tumor responded to treatment?",
+      "history": [
+        {
+          "role": "assistant",
+          "text": "Capture run: this is a fake answer. No AI call was made."
+        },
+        {
+          "role": "user",
+          "text": "Summarize"
+        },
+        {
+          "role": "assistant",
+          "text": "Capture run: this is a fake answer. No AI call was made."
+        }
+      ],
+      "view": {
+        "selectedItemId": "DiagnosticReport/a956893214499959",
+        "selectedItemIds": [
+          "ImagingStudy/a508258761846499",
+          "ImagingStudy/a372611551565644",
+          "ImagingStudy/a411079800582267",
+          "ImagingStudy/a5748109426316800",
+          "ImagingStudy/a5748109426316801",
+          "ImagingStudy/a5748109426316802",
+          "ImagingStudy/a5748109426316804",
+          "ImagingStudy/a956893214499959",
+          "DiagnosticReport/a508258761846499",
+          "DiagnosticReport/a372611551565644",
+          "DiagnosticReport/a411079800582267",
+          "DiagnosticReport/a956893214499959"
+        ],
+        "panes": {
+          "imageItemIds": [
+            "ImagingStudy/a508258761846499"
+          ],
+          "textItemId": "DiagnosticReport/a508258761846499"
+        },
+        "lanes": [
+          "imaging",
+          "report",
+          "pathology",
+          "diagnosis",
+          "encounter",
+          "lab",
+          "medication"
+        ],
+        "timeRange": {
+          "from": "2000-01-14",
+          "to": "2000-05-08"
+        }
+      }
+    }
+  }
+]

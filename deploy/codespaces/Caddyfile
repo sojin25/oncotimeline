@@ -1,0 +1,39 @@
+# One public port (8080). Caddy runs in the backend's network namespace (see docker-compose.yml), so the
+# backend sees Caddy as 127.0.0.1 and the Settings API (localhost only) works inside a private codespace.
+# No TLS here: the GitHub port forwarder terminates HTTPS.
+{
+	auto_https off
+	admin off
+	servers {
+		# Trust only private addresses (the forwarder reaches us from loopback / docker bridge), and walk
+		# X-Forwarded-For from the right: the first non-private address is the client. Extra entries a client
+		# invents on the left are ignored.
+		trusted_proxies static private_ranges
+		trusted_proxies_strict
+		client_ip_headers X-Forwarded-For
+	}
+}
+
+:8080 {
+	handle /api/* {
+		request_body {
+			max_size 256KB
+		}
+		reverse_proxy localhost:8001 {
+			# overwrite (not append) with one clean address, so the backend (TRUST_PROXY=1) can use the first entry
+			header_up X-Forwarded-For {client_ip}
+			header_up -X-Real-IP
+			flush_interval -1
+			transport http {
+				response_header_timeout 180s
+			}
+		}
+	}
+
+	handle {
+		encode zstd gzip
+		root * /srv/www
+		try_files {path} /index.html
+		file_server
+	}
+}

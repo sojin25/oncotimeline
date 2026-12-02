@@ -1,0 +1,95 @@
+# OncoTimeline in GitHub Codespaces (one app port). Run through deploy/codespaces/up.sh (it sets the variables).
+# Only the app port is published to the codespace; HAPI/Orthanc are bound to 127.0.0.1 of the codespace for the
+# importer and are NOT forwarded (see .devcontainer/devcontainer.json).
+name: ${COMPOSE_PROJECT_NAME:-oncotimeline}
+services:
+  hapi:
+    image: hapiproject/hapi:v8.12.0-2
+    user: root
+    ports:
+      - "127.0.0.1:${HAPI_PORT:-18090}:8080"
+    environment:
+      HAPI_FHIR_FHIR_VERSION: R5
+      HAPI_FHIR_ENFORCE_REFERENTIAL_INTEGRITY_ON_WRITE: "false"
+      HAPI_FHIR_ENFORCE_REFERENTIAL_INTEGRITY_ON_DELETE: "false"
+      HAPI_FHIR_CLIENT_ID_STRATEGY: ANY
+      HAPI_FHIR_ALLOW_EXTERNAL_REFERENCES: "true"
+      HAPI_FHIR_ALLOW_PLACEHOLDER_REFERENCES: "true"
+      # "next" page links must be reachable by the backend (see the alias below)
+      HAPI_FHIR_SERVER_ADDRESS: http://localhost-fhir:8080/fhir
+      SPRING_DATASOURCE_URL: jdbc:h2:file:/data/h2/hapi;DB_CLOSE_DELAY=-1;AUTO_SERVER=FALSE
+      SPRING_DATASOURCE_USERNAME: sa
+      SPRING_DATASOURCE_PASSWORD: ""
+      SPRING_DATASOURCE_DRIVERCLASSNAME: org.h2.Driver
+      SPRING_JPA_PROPERTIES_HIBERNATE_DIALECT: ca.uhn.fhir.jpa.model.dialect.HapiFhirH2Dialect
+      JAVA_TOOL_OPTIONS: "-Xmx2g"
+    volumes:
+      - hapi-data:/data
+    networks:
+      default:
+        # backend/app/local.py only accepts base URLs that start with http://localhost. A name that starts with
+        # "localhost" passes that check without changing the backend.
+        aliases: [localhost-fhir]
+    restart: unless-stopped
+
+  orthanc:
+    image: orthancteam/orthanc:latest
+    ports:
+      - "127.0.0.1:${ORTHANC_PORT:-18042}:8042"
+    environment:
+      ORTHANC__AUTHENTICATION_ENABLED: "false"
+      ORTHANC__REMOTE_ACCESS_ALLOWED: "true"
+      DICOM_WEB_PLUGIN_ENABLED: "true"
+      ORTHANC__DICOM_WEB__ENABLE: "true"
+      ORTHANC__DICOM_WEB__ROOT: /dicom-web/
+      ORTHANC__DICOM_WEB__ENABLE_WADO: "true"
+      ORTHANC__MAXIMUM_STORAGE_SIZE: "0"
+      ORTHANC__DICOM_SERVER_ENABLED: "false"
+    volumes:
+      - orthanc-data:/var/lib/orthanc/db
+    networks:
+      default:
+        aliases: [localhost-dicom]
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ../../backend
+      dockerfile: Dockerfile
+    environment:
+      FHIR_BASE: http://localhost-fhir:8080/fhir
+      DICOMWEB_BASE: http://localhost-dicom:8042/dicom-web
+      # Set by up.sh. Empty string = off. The key is passed through from the codespace environment (a Codespaces
+      # secret); it is never written to a file. No env_file on purpose.
+      PUBLIC_MODE: ${PUBLIC_MODE:-}
+      LIVE_UNTIL: ${LIVE_UNTIL:-}
+      LLM_TOTAL_LIMIT_USD: ${LLM_TOTAL_LIMIT_USD:-}
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-}
+      TRUST_PROXY: "1"
+      ANTHROPIC_API_KEY:
+    ports:
+      # the ONE app port (Caddy listens in this container's network namespace)
+      - "${APP_BIND:-0.0.0.0}:${APP_PORT:-8080}:8080"
+    volumes:
+      # prewarmed LLM answers + spend counter + settings.json + image cache. Not part of the image.
+      - ./data:/srv/data
+    user: "${APP_UID:-1000}:${APP_GID:-1000}"
+    depends_on:
+      - hapi
+      - orthanc
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ../../frontend
+      dockerfile: ../deploy/codespaces/web.Dockerfile
+    network_mode: "service:backend"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+    depends_on:
+      - backend
+    restart: unless-stopped
+
+volumes:
+  hapi-data:
+  orthanc-data:

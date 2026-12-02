@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: Inter, system-ui, sans-serif;
+  --color-lane-imaging: #1d4ed8;
+  --color-lane-report: #475569; /* reports + pathology */
+  --color-lane-clinical: #6d28d9;
+  --color-lane-diagnosis: #0f766e;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f9;
+  color: #0f172a;
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
+
+/* One screen, no page scroll (F-65). Only inner boxes scroll. */
+html, body, #root { height: 100%; }
+body { overflow: hidden; }
+#root { position: relative; overflow: hidden; } /* contains absolutely positioned .sr-only nodes inside scrolled boxes */
+
+/* Auto demo: click ripple under the fake cursor. */
+.demo-ripple {
+  position: absolute;
+  left: -16px;
+  top: -16px;
+  width: 32px;
+  height: 32px;
+  border-radius: 9999px;
+  border: 3px solid #1d4ed8;
+  background: rgb(29 78 216 / 0.25);
+  animation: demo-ripple 600ms ease-out forwards;
+}
+@keyframes demo-ripple {
+  from { transform: scale(0.3); opacity: 1; }
+  to { transform: scale(1.6); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .demo-ripple { animation-duration: 1ms; }
+}

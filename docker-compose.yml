@@ -1,0 +1,45 @@
+# Local demo data servers. Bind to 127.0.0.1 only. No auth (local only).
+services:
+  hapi:
+    image: hapiproject/hapi:v8.12.0-2
+    user: root  # named volume is root-owned; H2 file needs write access
+    ports:
+      - "127.0.0.1:8090:8080"
+    environment:
+      HAPI_FHIR_FHIR_VERSION: R5
+      HAPI_FHIR_ENFORCE_REFERENTIAL_INTEGRITY_ON_WRITE: "false"
+      HAPI_FHIR_ENFORCE_REFERENTIAL_INTEGRITY_ON_DELETE: "false"
+      HAPI_FHIR_CLIENT_ID_STRATEGY: ANY
+      HAPI_FHIR_ALLOW_EXTERNAL_REFERENCES: "true"
+      HAPI_FHIR_ALLOW_PLACEHOLDER_REFERENCES: "true"
+      HAPI_FHIR_SERVER_ADDRESS: http://localhost:8090/fhir
+      SPRING_DATASOURCE_URL: jdbc:h2:file:/data/h2/hapi;DB_CLOSE_DELAY=-1;AUTO_SERVER=FALSE
+      SPRING_DATASOURCE_USERNAME: sa
+      SPRING_DATASOURCE_PASSWORD: ""
+      SPRING_DATASOURCE_DRIVERCLASSNAME: org.h2.Driver
+      SPRING_JPA_PROPERTIES_HIBERNATE_DIALECT: ca.uhn.fhir.jpa.model.dialect.HapiFhirH2Dialect
+      JAVA_TOOL_OPTIONS: "-Xmx1g"
+    volumes:
+      - hapi-data:/data
+    restart: unless-stopped
+
+  orthanc:
+    image: orthancteam/orthanc:latest
+    ports:
+      - "127.0.0.1:8042:8042"
+    environment:
+      ORTHANC__AUTHENTICATION_ENABLED: "false"
+      ORTHANC__REMOTE_ACCESS_ALLOWED: "true"
+      DICOM_WEB_PLUGIN_ENABLED: "true"
+      ORTHANC__DICOM_WEB__ENABLE: "true"
+      ORTHANC__DICOM_WEB__ROOT: /dicom-web/
+      ORTHANC__DICOM_WEB__ENABLE_WADO: "true"
+      ORTHANC__MAXIMUM_STORAGE_SIZE: "0"
+      ORTHANC__DICOM_SERVER_ENABLED: "false"
+    volumes:
+      - orthanc-data:/var/lib/orthanc/db
+    restart: unless-stopped
+
+volumes:
+  hapi-data:
+  orthanc-data:

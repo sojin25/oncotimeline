@@ -1,0 +1,4631 @@
+{
+  "resourceType": "Bundle",
+  "type": "transaction",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-001",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Breast clinic"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-04-14",
+          "end": "2008-04-14"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Breast clinic visit"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-001",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-001",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-04-14T12:00:00Z",
+        "description": "Breast clinic visit",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-001"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogSGlzdG9yeSBvZiBsZWZ0IGJyZWFzdCBsdW1wZWN0b215IGFuZCByYWRpYXRpb24uIFJlcG9ydHMgYSBwYWxwYWJsZSBhcmVhIGluIHRoZSBsZWZ0IGJyZWFzdC4KTzogQmlsYXRlcmFsIGRpYWdub3N0aWMgbWFtbW9ncmFtIDIwMDgtMDQtMTI6IGxlZnQgbHVtcGVjdG9teSBjaGFuZ2VzLCBiZW5pZ24gKEJJLVJBRFMgMik7IHJpZ2h0IGJyZWFzdCBuZWdhdGl2ZSAoQkktUkFEUyAxKS4KQTogUGFscGFibGUgbGVmdCBicmVhc3QgZmluZGluZyB3aXRoIGJlbmlnbi1hcHBlYXJpbmcgbWFtbW9ncmFtLgpQOiBCcmVhc3QgTVJJIGZvciBmdXJ0aGVyIGV2YWx1YXRpb24sIGNvbnRpbnVlIHRhbW94aWZlbiwgdHVtb3IgbWFya2VycyB0b2RheS4=",
+              "title": "Breast clinic visit (2008-04-14)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-001",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-001",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Leukocytes [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 6.4,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 11.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-001",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-002",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Hemoglobin [Mass/volume] in Blood",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 13.5,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 16.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-002",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-002"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-003",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Platelets [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "777-3",
+              "display": "Platelets [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 250.8,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 150,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 400,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-003",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-003"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-004",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Creatinine [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 0.9,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.6,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1.2,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-004",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-004"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-005",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 26.7,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 10,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 40,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-005",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-005"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-006",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 23.6,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 7,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 56,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-006",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-006"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-007",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2532-0",
+              "display": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 210.4,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 140,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 280,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-007",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-007"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-008",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6875-9",
+              "display": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 15.2,
+          "unit": "U/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            },
+            "high": {
+              "value": 30,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-008",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-008"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-009",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2039-6",
+              "display": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "effectiveDateTime": "2008-04-14T08:30:00Z",
+        "valueQuantity": {
+          "value": 1.7,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 3.0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-009",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-009"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-002",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Breast surgery clinic"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-04-25",
+          "end": "2008-04-25"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Breast surgery consultation"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-002",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-002"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-002",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-04-25T12:00:00Z",
+        "description": "Breast surgery consultation",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-002"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogUGFscGFibGUgbGVmdCBicmVhc3QgYXJlYSBwZXJzaXN0cy4KTzogQnJlYXN0IE1SSSAyMDA4LTA0LTE5OiBleHBlY3RlZCBwb3N0LXRyZWF0bWVudCBjaGFuZ2VzIG9uIHRoZSBsZWZ0LCBiZW5pZ24gKEJJLVJBRFMgMik7IHJpZ2h0IGJyZWFzdCBuZWdhdGl2ZS4gTGVmdCBkaWFnbm9zdGljIG1hbW1vZ3JhbSBhbHNvIGJlbmlnbi4KQTogUGVyc2lzdGVudCBwYWxwYWJsZSBmaW5kaW5nIG9uIGV4YW0gZGVzcGl0ZSBiZW5pZ24gaW1hZ2luZy4KUDogT2ZmZXIgd2lyZS1sb2NhbGl6ZWQgZXhjaXNpb24gb2YgdGhlIHBhbHBhYmxlIGFyZWEsIHNjaGVkdWxlZCAyMDA4LTA1LTI0IGFmdGVyIHByZS1vcGVyYXRpdmUgdmlzaXQu",
+              "title": "Breast surgery consultation (2008-04-25)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-002",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-002"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-010",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Leukocytes [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 6.9,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 11.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-010",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-010"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-011",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Hemoglobin [Mass/volume] in Blood",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 13.1,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 16.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-011",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-011"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-012",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Platelets [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "777-3",
+              "display": "Platelets [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 268.7,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 150,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 400,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-012",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-012"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-013",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Creatinine [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 0.9,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.6,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1.2,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-013",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-013"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-014",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 22.5,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 10,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 40,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-014",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-014"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-015",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 25.3,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 7,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 56,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-015",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-015"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-016",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2532-0",
+              "display": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 214.5,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 140,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 280,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-016",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-016"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-017",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6875-9",
+              "display": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 15.8,
+          "unit": "U/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            },
+            "high": {
+              "value": 30,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-017",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-017"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-018",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2039-6",
+              "display": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-002"
+        },
+        "effectiveDateTime": "2008-04-25T08:30:00Z",
+        "valueQuantity": {
+          "value": 1.8,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 3.0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-018",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-018"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-003",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Dermatology clinic"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-04-29",
+          "end": "2008-04-29"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Dermatology visit, skin biopsy results"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-003",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-003"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-003",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-04-29T12:00:00Z",
+        "description": "Dermatology visit, skin biopsy results",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-003"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogU2tpbiBiaW9wc2llcyB0YWtlbiBpbiBNYXJjaCBmb3Igc2V2ZXJhbCBuZXcgbGVzaW9ucy4KTzogUmVwb3J0cyByZXZpZXdlZDogcmlnaHQgamF3bGluZSBiaW9wc3kgc2hvd3MgbWVsYW5vbWEgaW4gc2l0dTsgbGF0ZXJhbCByaWdodCBicmVhc3QgbGVzaW9uIGlzIHNlYm9ycmhlaWMga2VyYXRvc2lzLCBpbmZsYW1lZC4KQTogTWVsYW5vbWEgaW4gc2l0dSBvZiByaWdodCBqYXdsaW5lOyBiZW5pZ24ga2VyYXRvc2lzLgpQOiBXaWRlIGxvY2FsIGV4Y2lzaW9uIG9mIGphd2xpbmUgbGVzaW9uIHRvIGJlIHNjaGVkdWxlZC4gU3VuIHByb3RlY3Rpb24gY291bnNlbGxpbmcu",
+              "title": "Dermatology visit, skin biopsy results (2008-04-29)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-003",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-003"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-004",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Breast surgery clinic"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-05-20",
+          "end": "2008-05-20"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Pre-operative visit"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-004",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-004"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-004",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-05-20T12:00:00Z",
+        "description": "Pre-operative visit",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-004"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogTm8gbmV3IHN5bXB0b21zLiBVbmRlcnN0YW5kcyB0aGUgcGxhbi4KTzogTGFicyByZXZpZXdlZCBhbmQgYWNjZXB0YWJsZSBmb3Igc3VyZ2VyeS4KQTogQ2xlYXJlZCBmb3IgbGVmdCBicmVhc3Qgd2lyZS1sb2NhbGl6ZWQgZXhjaXNpb24uClA6IFN1cmdlcnkgb24gMjAwOC0wNS0yNC4gSG9sZCBpYnVwcm9mZW4gZm9yIDUgZGF5cyBiZWZvcmUgc3VyZ2VyeS4=",
+              "title": "Pre-operative visit (2008-05-20)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-004",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-004"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-019",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Leukocytes [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 7.1,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 11.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-019",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-019"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-020",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Hemoglobin [Mass/volume] in Blood",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 13.0,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 16.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-020",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-020"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-021",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Platelets [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "777-3",
+              "display": "Platelets [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 256.7,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 150,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 400,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-021",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-021"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-022",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Creatinine [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 0.9,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.6,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1.2,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-022",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-022"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-023",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 26.5,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 10,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 40,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-023",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-023"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-024",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 26.9,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 7,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 56,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-024",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-024"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-025",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2532-0",
+              "display": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 214.2,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 140,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 280,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-025",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-025"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-026",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6875-9",
+              "display": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 16.1,
+          "unit": "U/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            },
+            "high": {
+              "value": 30,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-026",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-026"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-027",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2039-6",
+              "display": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "effectiveDateTime": "2008-05-20T08:30:00Z",
+        "valueQuantity": {
+          "value": 1.8,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 3.0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-027",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-027"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-005",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Ambulatory surgery"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-05-24",
+          "end": "2008-05-24"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Left breast wire-localized excision (day surgery)"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-005",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-005"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-005",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-05-24T12:00:00Z",
+        "description": "Left breast wire-localized excision (day surgery)",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-005"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogQXJyaXZlZCBmb3IgcGxhbm5lZCBzdXJnZXJ5LCBubyBmZXZlci4KTzogV2lyZSBwbGFjZWQgcHJlLW9wZXJhdGl2ZWx5LiBTcGVjaW1lbiByYWRpb2dyYXBoIDIwMDgtMDUtMjQgc2hvd3MgaW50YWN0IHdpcmUgYW5kIHN1cmdpY2FsIGNsaXAgaW4gdGhlIHNwZWNpbWVuLgpBOiBVbmNvbXBsaWNhdGVkIGV4Y2lzaW9uIG9mIHRoZSBsb2NhbGl6ZWQgbGVmdCBicmVhc3QgYXJlYS4KUDogU3BlY2ltZW4gdG8gcGF0aG9sb2d5LiBEaXNjaGFyZ2VkIGhvbWUgdGhlIHNhbWUgZGF5IHdpdGggb3JhbCBhbmFsZ2VzaWEu",
+              "title": "Left breast wire-localized excision (day surgery) (2008-05-24)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-005",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-005"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-006",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Breast surgery clinic"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-06-03",
+          "end": "2008-06-03"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Post-operative visit"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-006",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-006"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-006",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-06-03T12:00:00Z",
+        "description": "Post-operative visit",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-006"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogTWlsZCBzb3JlbmVzcyBvbmx5LCBubyBkcmFpbmFnZS4KTzogSW5jaXNpb24gaGVhbGluZyB3ZWxsLCBubyBoZW1hdG9tYS4gRmluYWwgcGF0aG9sb2d5IHJlcG9ydCBpcyBub3QgcGFydCBvZiB0aGlzIHJlY29yZC4KQTogVW5jb21wbGljYXRlZCByZWNvdmVyeSBhZnRlciBsZWZ0IGJyZWFzdCBleGNpc2lvbi4KUDogRGlzY3VzcyBwYXRob2xvZ3kgd2hlbiBmaW5hbGl6ZWQsIGNvbnRpbnVlIHRhbW94aWZlbiwgcm91dGluZSBzY3JlZW5pbmcgaW4gMSB5ZWFyIHBlciByYWRpb2xvZ3ku",
+              "title": "Post-operative visit (2008-06-03)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-006",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-006"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-028",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Leukocytes [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 6.7,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 11.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-028",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-028"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-029",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Hemoglobin [Mass/volume] in Blood",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 13.5,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 16.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-029",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-029"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-030",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Platelets [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "777-3",
+              "display": "Platelets [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 251.9,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 150,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 400,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-030",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-030"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-031",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Creatinine [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 0.9,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.6,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1.2,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-031",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-031"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-032",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 21.9,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 10,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 40,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-032",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-032"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-033",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 25.5,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 7,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 56,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-033",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-033"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-034",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2532-0",
+              "display": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 217.1,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 140,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 280,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-034",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-034"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-035",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6875-9",
+              "display": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 15.5,
+          "unit": "U/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            },
+            "high": {
+              "value": 30,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-035",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-035"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-036",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2039-6",
+              "display": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-006"
+        },
+        "effectiveDateTime": "2008-06-03T08:30:00Z",
+        "valueQuantity": {
+          "value": 1.7,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 3.0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-036",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-036"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-enc-007",
+      "resource": {
+        "status": "completed",
+        "class": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+                "code": "AMB",
+                "display": "ambulatory"
+              }
+            ]
+          }
+        ],
+        "type": [
+          {
+            "text": "Medical oncology clinic"
+          }
+        ],
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "actualPeriod": {
+          "start": "2008-06-24",
+          "end": "2008-06-24"
+        },
+        "reason": [
+          {
+            "value": [
+              {
+                "concept": {
+                  "text": "Medical oncology follow-up"
+                }
+              }
+            ]
+          }
+        ],
+        "resourceType": "Encounter",
+        "id": "syn-sally-enc-007",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Encounter/syn-sally-enc-007"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-doc-007",
+      "resource": {
+        "status": "current",
+        "type": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "11506-3",
+              "display": "Progress note"
+            }
+          ],
+          "text": "Progress note"
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "date": "2008-06-24T12:00:00Z",
+        "description": "Medical oncology follow-up",
+        "context": [
+          {
+            "reference": "Encounter/syn-sally-enc-007"
+          }
+        ],
+        "content": [
+          {
+            "attachment": {
+              "contentType": "text/plain",
+              "language": "en",
+              "data": "UzogRG9pbmcgd2VsbCwgdG9sZXJhdGluZyB0YW1veGlmZW4gd2l0aCBvY2Nhc2lvbmFsIGhvdCBmbGFzaGVzLgpPOiBCcmVhc3QgaW1hZ2luZyBpbiBBcHJpbCBiZW5pZ24gKEJJLVJBRFMgMiBvbiBtYW1tb2dyYW0gYW5kIE1SSSkuIFR1bW9yIG1hcmtlcnMgc3RhYmxlLgpBOiBIaXN0b3J5IG9mIGxlZnQgYnJlYXN0IGNhbmNlciB0cmVhdGVkIHdpdGggbHVtcGVjdG9teSBhbmQgcmFkaWF0aW9uLCBubyBldmlkZW5jZSBvZiByZWN1cnJlbmNlIG9uIGltYWdpbmcuClA6IENvbnRpbnVlIHRhbW94aWZlbiwgYW5udWFsIG1hbW1vZ3JhcGh5LCByZXR1cm4gaW4gNiBtb250aHMu",
+              "title": "Medical oncology follow-up (2008-06-24)"
+            }
+          }
+        ],
+        "resourceType": "DocumentReference",
+        "id": "syn-sally-doc-007",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "DocumentReference/syn-sally-doc-007"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-037",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Leukocytes [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6690-2",
+              "display": "Leukocytes [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 7.2,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 4.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 11.0,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-037",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-037"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-038",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Hemoglobin [Mass/volume] in Blood",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "718-7",
+              "display": "Hemoglobin [Mass/volume] in Blood"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 13.4,
+          "unit": "g/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "g/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 12.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            },
+            "high": {
+              "value": 16.0,
+              "unit": "g/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "g/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-038",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-038"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-039",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Platelets [#/volume] in Blood by Automated count",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "777-3",
+              "display": "Platelets [#/volume] in Blood by Automated count"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 266.1,
+          "unit": "10*3/uL",
+          "system": "http://unitsofmeasure.org",
+          "code": "10*3/uL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 150,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            },
+            "high": {
+              "value": 400,
+              "unit": "10*3/uL",
+              "system": "http://unitsofmeasure.org",
+              "code": "10*3/uL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-039",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-039"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-040",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Creatinine [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2160-0",
+              "display": "Creatinine [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 0.9,
+          "unit": "mg/dL",
+          "system": "http://unitsofmeasure.org",
+          "code": "mg/dL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0.6,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            },
+            "high": {
+              "value": 1.2,
+              "unit": "mg/dL",
+              "system": "http://unitsofmeasure.org",
+              "code": "mg/dL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-040",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-040"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-041",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1920-8",
+              "display": "Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 22.5,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 10,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 40,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-041",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-041"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-042",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "1742-6",
+              "display": "Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 27.8,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 7,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 56,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-042",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-042"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-043",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2532-0",
+              "display": "Lactate dehydrogenase [Enzymatic activity/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 221.8,
+          "unit": "U/L",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/L"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 140,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            },
+            "high": {
+              "value": 280,
+              "unit": "U/L",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/L"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-043",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-043"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-044",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "6875-9",
+              "display": "Cancer Ag 15-3 [Units/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 14.9,
+          "unit": "U/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "U/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            },
+            "high": {
+              "value": 30,
+              "unit": "U/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "U/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-044",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-044"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-obs-045",
+      "resource": {
+        "status": "final",
+        "category": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+                "code": "laboratory",
+                "display": "Laboratory"
+              }
+            ]
+          }
+        ],
+        "code": {
+          "text": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma",
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "2039-6",
+              "display": "Carcinoembryonic Ag [Mass/volume] in Serum or Plasma"
+            }
+          ]
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-007"
+        },
+        "effectiveDateTime": "2008-06-24T08:30:00Z",
+        "valueQuantity": {
+          "value": 1.6,
+          "unit": "ng/mL",
+          "system": "http://unitsofmeasure.org",
+          "code": "ng/mL"
+        },
+        "interpretation": [
+          {
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/v3-ObservationInterpretation",
+                "code": "N"
+              }
+            ]
+          }
+        ],
+        "referenceRange": [
+          {
+            "low": {
+              "value": 0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            },
+            "high": {
+              "value": 3.0,
+              "unit": "ng/mL",
+              "system": "http://unitsofmeasure.org",
+              "code": "ng/mL"
+            }
+          }
+        ],
+        "resourceType": "Observation",
+        "id": "syn-sally-obs-045",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "Observation/syn-sally-obs-045"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-med-001",
+      "resource": {
+        "status": "active",
+        "intent": "order",
+        "medication": {
+          "concept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "10324",
+                "display": "tamoxifen"
+              }
+            ],
+            "text": "tamoxifen"
+          }
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "authoredOn": "2008-04-14",
+        "dosageInstruction": [
+          {
+            "text": "20 mg orally once daily (adjuvant endocrine therapy, ongoing)",
+            "timing": {
+              "repeat": {
+                "boundsPeriod": {
+                  "start": "2008-04-14"
+                }
+              }
+            }
+          }
+        ],
+        "dispenseRequest": {
+          "validityPeriod": {
+            "start": "2008-04-14"
+          }
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-001"
+        },
+        "resourceType": "MedicationRequest",
+        "id": "syn-sally-med-001",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/syn-sally-med-001"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-med-002",
+      "resource": {
+        "status": "completed",
+        "intent": "order",
+        "medication": {
+          "concept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "2180",
+                "display": "cefazolin"
+              }
+            ],
+            "text": "cefazolin"
+          }
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "authoredOn": "2008-05-20",
+        "dosageInstruction": [
+          {
+            "text": "2 g IV once before incision",
+            "timing": {
+              "repeat": {
+                "boundsPeriod": {
+                  "start": "2008-05-24",
+                  "end": "2008-05-24"
+                }
+              }
+            }
+          }
+        ],
+        "dispenseRequest": {
+          "validityPeriod": {
+            "start": "2008-05-24",
+            "end": "2008-05-24"
+          }
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-004"
+        },
+        "resourceType": "MedicationRequest",
+        "id": "syn-sally-med-002",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/syn-sally-med-002"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-med-003",
+      "resource": {
+        "status": "completed",
+        "intent": "order",
+        "medication": {
+          "concept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "5640",
+                "display": "ibuprofen"
+              }
+            ],
+            "text": "ibuprofen"
+          }
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "authoredOn": "2008-05-24",
+        "dosageInstruction": [
+          {
+            "text": "400 mg orally every 6 hours as needed for pain",
+            "timing": {
+              "repeat": {
+                "boundsPeriod": {
+                  "start": "2008-05-24",
+                  "end": "2008-05-31"
+                }
+              }
+            }
+          }
+        ],
+        "dispenseRequest": {
+          "validityPeriod": {
+            "start": "2008-05-24",
+            "end": "2008-05-31"
+          }
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-005"
+        },
+        "resourceType": "MedicationRequest",
+        "id": "syn-sally-med-003",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/syn-sally-med-003"
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:syn-sally-med-004",
+      "resource": {
+        "status": "completed",
+        "intent": "order",
+        "medication": {
+          "concept": {
+            "coding": [
+              {
+                "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+                "code": "161",
+                "display": "acetaminophen"
+              }
+            ],
+            "text": "acetaminophen"
+          }
+        },
+        "subject": {
+          "reference": "Patient/siimsally"
+        },
+        "authoredOn": "2008-05-24",
+        "dosageInstruction": [
+          {
+            "text": "650 mg orally every 6 hours as needed for pain",
+            "timing": {
+              "repeat": {
+                "boundsPeriod": {
+                  "start": "2008-05-24",
+                  "end": "2008-05-31"
+                }
+              }
+            }
+          }
+        ],
+        "dispenseRequest": {
+          "validityPeriod": {
+            "start": "2008-05-24",
+            "end": "2008-05-31"
+          }
+        },
+        "encounter": {
+          "reference": "Encounter/syn-sally-enc-005"
+        },
+        "resourceType": "MedicationRequest",
+        "id": "syn-sally-med-004",
+        "meta": {
+          "tag": [
+            {
+              "system": "urn:tsukurad:synthetic",
+              "code": "synthetic-addon",
+              "display": "Synthetic add-on (not from SIIM)"
+            }
+          ]
+        }
+      },
+      "request": {
+        "method": "PUT",
+        "url": "MedicationRequest/syn-sally-med-004"
+      }
+    }
+  ]
+}
