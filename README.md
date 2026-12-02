@@ -8,6 +8,51 @@ This repository is the source code as submitted (a clean copy of our working rep
 
 > Not for clinical use. Synthetic and de-identified data only. No real patient data.
 
+## Background and design (the presentation)
+
+The finalist talk is the 86-second video, then the points below. Video: https://sojin25.github.io/oncotimeline-demo/media/oncotimeline-demo.mp4
+
+### Why
+
+A radiologist's job is reading images. But before every image there is another kind of reading: the chart, the prior reports, the pathology, the labs, the treatment. That text and those numbers sit in different systems, and the time before a study is short. OncoTimeline reads the record for you, shows it on one timeline with sources, and checks it for what can fool the reader (*Check before reading*).
+
+### Our own small EHR and PACS
+
+We copied the SIIM hackathon data (FHIR R5 and DICOMweb, mock and synthetic patients, with the SIIM server lead's permission) to a laptop and started our own electronic health record and PACS there, both in Docker: **HAPI FHIR** as the EHR and **Orthanc** as the PACS. The app talks to them only through the standards, so it can be pointed at a hospital system in the same way.
+
+```mermaid
+flowchart LR
+  SIIM["SIIM hackathon server<br/>FHIR R5 + DICOMweb<br/>(read once, GET only)"] -- copy --> HAPI
+  SIIM -- copy --> ORTHANC
+  subgraph Docker["Docker on one laptop"]
+    HAPI["HAPI FHIR = EHR<br/>notes, labs, medications, reports"]
+    ORTHANC["Orthanc = PACS<br/>CT, PET/CT, MRI (DICOMweb)"]
+  end
+  APP["OncoTimeline<br/>timeline, viewer, rule engine,<br/>citation checks, spending limits"]
+  APP -- FHIR --> HAPI
+  APP -- DICOMweb --> ORTHANC
+  APP -- text only --> LLM["Claude API<br/>or a local open-weight model<br/>(chosen in Settings)"]
+```
+
+### The AI and its cost
+
+The app uses the Claude API, paid from the USD 100 API credit that the hackathon provided. The server enforces a limit of **USD 3 per patient**. In practice a patient costs **less than USD 1**: one Summarize is under USD 0.10 and repeated questions are answered from a cache at USD 0, so the limit is normally never reached. All development and demos so far used about USD 2 of AI cost in the app.
+
+### Patient data and the cloud
+
+Sending EHR and PACS data to a cloud AI needs great care. Two ways are realistic today:
+
+1. **Cloud, done carefully.** On AWS or Google Cloud, (a) build a closed private network between the hospital and the cloud, and (b) use the model through Amazon Bedrock or Vertex AI, under terms that inputs are not used for training.
+2. **On-premises.** Run an open-weight model inside the hospital, so nothing leaves the building. On a laptop, a 9-billion-parameter open-weight model wrote a fully cited summary in 8.5 seconds at no API cost.
+
+OncoTimeline supports both: in **Settings** you switch between a cloud API (Claude, OpenAI) and a local open-weight model. The timeline, the reading rules and the citation checks are the same either way.
+
+This demo has no private network. It uses only mock and synthetic patients, so its data is public by design; with real patients, one of the two ways above comes first.
+
+### Acknowledgement
+
+*Check before reading* was suggested during the hackathon by Ibraheem Shaikh, a radiology resident at BIDMC, in a Slack message: flag FDG confounders on each PET, such as dexamethasone or hyperglycemia, a scan too soon after a chemotherapy cycle, G-CSF marrow uptake, a recent biopsy site, post-radiation inflammation. It was in the product an hour later, and it led us to rebuild the program so that radiologists can build in the specific knowledge and guidelines they need before reading. Thank you.
+
 ## Three ways to see it
 
 | | What it is | AI | Data |
